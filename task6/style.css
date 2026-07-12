@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --color: skyblue;
+    --text: black;
+}
+
+body{
+    font-family: Arial;
+    background-color: #eee;
+    color: var(--text);
+}
+
+header{
+    background-color: var(--color);
+    text-align: center;
+    padding: 20px;
+}
+
+#main-title{
+    font-size: 30px;
+    color:rgb(250, 2, 126)!important; /* override color */
+}
+
+.profile-card{
+
+    --card: white;
+
+    background-color: var(--card);
+
+    width: 80%;
+    max-width: 500px;
+    min-height: 60vh;
+
+    margin: 20px auto;
+    padding: 20px;
+
+    text-align: center;
+}
+
+.profile-image{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    cursor: grab;
+}
+
+h2,h3{
+    margin: 10px;
+}
+
+h2{
+    color: rgb(38, 150, 184);
+}
+
+.profile-card h2{
+    color: rgb(39, 152, 183);
+}
+
+.profile-card > h2{
+    font-size: 25px;
+}
+
+.about{
+    width: 80%;
+    margin: auto;
+    font-size: 1em;
+    cursor: help;
+}
+
+.skills{
+    width: 50vw;
+    margin: auto;
+}
+
+.skills li{
+    margin: 5px;
+}
+
+.contact-button{
+    display: inline-block;
+    padding: 15px;
+    background-color: var(--color);
+    color: white;
+    text-decoration: none;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.contact-button:hover{
+    background-color: black;
+}
+
+.overflow-box{
+    width: 60%;
+    height: 100px;
+    border: 2px solid black;
+    margin: 20px auto;
+    padding: 10px;
+    overflow: auto;
+}
+
+footer{
+    background: gray url("./images/images.jpg") no-repeat center;
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    cursor: not-allowed;
+}
